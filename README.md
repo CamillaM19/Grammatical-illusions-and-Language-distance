@@ -1,4 +1,4 @@
-# Repository specifications for: Add title
+# Repository specifications for: "Better together: Dynamic and composite effects of language distance and variables of the bilingual experience on the processing of grammatical illusions"
 
 File List:
 
